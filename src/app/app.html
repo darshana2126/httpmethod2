@@ -1,0 +1,22 @@
+<h2>Angular HTTP Methods Demo</h2>
+
+<button (click)="getAllStudents()">GET</button>
+<button (click)="addStudent()">POST</button>
+<button (click)="updateStudent()">PUT</button>
+<button (click)="deleteStudent()">DELETE</button>
+
+<hr>
+
+<table border ="1" cellpadding="10">
+  <tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Course</th>
+  </tr>
+
+  <tr *ngFor="let s of students">
+    <td>{{ s.id }}</td>
+    <td>{{ s.name }}</td>
+    <td>{{ s.course }}</td>
+  </tr>
+</table>
